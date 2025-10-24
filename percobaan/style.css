@@ -1,0 +1,158 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  color: #333;
+  background: #f9f9f9;
+}
+
+/* Header */
+header {
+  background: #111;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #d35400;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #d35400;
+}
+
+/* Main Content */
+.main-content {
+  margin-top: 80px;
+}
+
+.page {
+  display: none;
+  padding: 40px 5%;
+}
+
+.page.active {
+  display: block;
+}
+
+.hero {
+  height: 80vh;
+  background: url("1.jpg") no-repeat center center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 300;
+  margin-bottom: 10px;
+}
+
+.hero h1 span {
+  font-weight: 700;
+}
+
+.hero p {
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.subtitle {
+  font-style: italic;
+  color: #777;
+  margin: 10px 0 30px;
+}
+
+/* Menu */
+.menu-category {
+  margin-bottom: 40px;
+}
+
+.menu-category h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px dashed #eee;
+}
+
+.menu-item h3 {
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.menu-item p {
+  color: #666;
+  max-width: 65%;
+}
+
+.price {
+  color: #d35400;
+  font-weight: bold;
+  white-space: nowrap;
+}
